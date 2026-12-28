@@ -53,3 +53,10 @@ The CSV contains 2,826 ratings per dimension from 118 raters across 25 face–vo
 The `rating` column contains the final audiovisual score; each Big Five score averages two items. The `face_z` and `voice_z` columns contain the already standardised unimodal predictors. Do not standardise them again or reverse the neuroticism scores. Missing audiovisual ratings are not imputed.
 
 The CSV does not include raw unimodal ratings, individual questionnaire-item responses, photographs or recordings. It therefore cannot be used to recompute the unimodal ICCs, reconstruct the original item scoring or derive the adjusted unimodal stimulus means.
+
+## Licence
+
+- **Analysis code:** The R reproduction script is licensed under the MIT Licence (see [LICENSE](LICENSE)).
+- **Research data:** The dataset `Frontiers_model_data.csv` is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International Licence (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/) (see [LICENSE-DATA.md](LICENSE-DATA.md)).
+
+Please cite the associated research article when using the code or data in academic work.
